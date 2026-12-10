@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        .box {
+            background-color: aqua;
+            width: 100px;
+            height: 100px;
+        }
+        .box:hover {
+            background-color: black;
+        }
+        .box:active {
+            background-color: brown;
+        }
+        input:focus {
+            background-color: antiquewhite;
+        }
+        
+        .fruits span:first-child {
+            color: blueviolet;
+        }
+        .fruits h3:last-child {
+            color: green;
+        }
+        .fruits *:nth-child(2) {
+            color: blue;
+        }
+        .fruits *:nth-child(2n) {
+            color: aqua;
+        }
+        .fruits *:not(span) {
+            color: yellow;
+        }
+    </style>
+    <title>가상 선택자</title>
+</head>
+<body>
+    <div class="box"></div>
+     <input type="text">
+
+      <div class="fruits">
+        <span>딸기</span>
+        <span>수박</span>
+        <div>오렌지</div>
+        <p>망고</p>
+        <h3>사과</h3>
+      </div>
+
+       <div class="box2">Box 안</div>
+
+        <input type="text" value="입력 안함" disabled>
+</body>
+</html>
