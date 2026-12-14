@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>실습2</title>
+    <style>
+        .container {
+            display: flex;
+        }
+        .box {
+            width: 100px;
+            height: 100px;
+            background-color: black;
+            border-radius: 7px;
+            margin: 10px;
+        }
+        @media screen and (max-width: 700px) {
+            .container {flex-direction: column;}
+            .box {background-color: aqua;}
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="screen box"></div>
+        <div class="screen box"></div>
+        <div class="screen box"></div>
+    </div>
+</body>
+</html>

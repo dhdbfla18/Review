@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>실습4</title>
+    <style>
+        .image {
+            height: 800px;
+            height: 500px;
+            background-color: skyblue;
+            margin: 10px;
+            background-image: url(https://www.nicepng.com/png/full/317-3179513_21-.png);
+        }
+        .a1 {
+            background-position: center;
+            background-repeat: repeat-x;
+        }
+        .a2 {
+            background-position: left 100px; top: 30px;
+            background-size: contain;
+            background-repeat: no-repeat;
+        }
+        .a3 {
+            background-position: right 30px; top: 30px;
+            background-size: cover;
+            background-repeat: no-repeat;
+        }
+    </style>
+</head>
+<body>
+    <div class="image a1">그림1</div>
+    <div class="image a2">그림2</div>
+    <div class="image a3">그림3</div>
+</body>
+</html>
