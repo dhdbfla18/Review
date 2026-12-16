@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>계산기</title>
+</head>
+<body>
+    <div>
+        <label>
+        값1: <input type="number" id="value1">
+        </label>
+    </div>
+    <div>
+        <label>
+            값2: <input type="number" id="value2">
+        </label>
+    </div>
+    <div>
+        <label>
+            연산자: <input type="text" id="operator" placeholder="+ - * /">
+        </label>
+    </div>
+    <div>
+        <label>
+            결과: <input type="text" id="result" readonly>
+        </label>
+    </div>
+    <br />
+    <button id="calcBtn">계산하기</button>
+    <button id="resetBtn">초기화</button>
+
+    <script>
+        document.getElementById("calcBtn").addEventListener("click", function(){
+            let a = Number(document.getElementById("value1").value);
+            let b = Number(document.getElementById("value2").value);
+            let op = document.getElementById("operator").value.trim();
+            let res = document.getElementById("result")
+
+            let out;
+
+            if(op==="+") out = a + b;
+            else if(op==="-") out = a - b;
+            else if(op==="*") out = a * b;
+            else if(op==="/") out = b===0 ? "0으로 나눌 수 없음" : a / b;
+            else out = "연산자 오류";
+
+            res.value = out;
+            });
+
+            
+
+            document.getElementById("resetBtn").addEventListener("click", function(){
+                document.getElementById("value1").value = "";
+                document.getElementById("value2").value ="";
+                document.getElementById("operator").value ="";
+                document.getElementById("result").value =""; 
+            });
+
+            // LLM 2nd에는 다른 방법
+
+    </script>
+</body>
+</html>
